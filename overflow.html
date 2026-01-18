@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overflow</title>
+    <style>
+        .box{
+            width: 300px;
+            height: 300px;
+            border: 3px solid blue;
+            /* overflow: scroll; */
+            /* overflow-y: scroll; */
+           overflow-y:auto;
+            
+        }
+        /* #box-1{
+            overflow: auto;
+            overflow-x: hidden;
+        } */
+         .ellipsis {
+            width: 200px;
+            border: 2px solid steelblue;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            /* text-overflow: clip; */
+         }
+    </style>
+</head>
+<body>
+    <header>
+        <p title="I am a serious learning. i am investing at last 6-8hrs every single day. No gap at all." class="ellipsis">I am a serious learning. i am investing at last 6-8hrs every single day. No gap at all.</p>
+    </header>
+    <section>
+        <!-- .box*2>h3{My Text Box $}+p>lorem200 -->
+         <div id="box-1" class="box">
+            <h3>My Text Box 1</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates quas consectetur quos totam deserunt iusto accusantium? Obcaecati recusandae illum placeat, labore autem aliquam unde consectetur non officia quod. Est id voluptatum amet temporibus repudiandae distinctio iste hic, quibusdam officiis provident unde quo impedit doloribus incidunt molestias, maxime soluta rem accusantium explicabo nostrum voluptas cupiditate iure tempore possimus. Atque natus quis ab voluptatum ratione? Dolor minus doloribus delectus, fuga rem iusto aperiam obcaecati consectetur rerum doloremque soluta vitae cum, repellendus nobis perspiciatis nulla! Laudantium ratione accusamus officia perferendis cumque, natus laborum saepe molestiae a quidem mollitia fuga quasi nemo perspiciatis deleniti veniam, eum sint facilis nostrum quaerat amet! Tempora magnam, quisquam in cupiditate asperiores dignissimos iure, dolore obcaecati eius reiciendis, quas eaque minus fuga soluta placeat temporibus ratione! Nihil cum magnam unde, dolorem ut in velit fuga fugiat, nesciunt laborum accusantium obcaecati tempora quos! Quia laboriosam vitae minus dolorum necessitatibus architecto esse suscipit magnam dolore illo id ex delectus numquam maxime aliquam facilis eius iusto, laudantium ad nostrum officiis! Aperiam beatae officia quidem corporis, odit modi? Quisquam sequi molestiae dolores reprehenderit excepturi tempore perspiciatis, corporis culpa rem quasi reiciendis ullam deserunt quaerat, illum enim perferendis. Ad labore eaque ipsam accusamus culpa.</p>
+         </div>
+         <div class="box">
+            <h3>My Text Box 2</h3>
+            <p>Temporibus omnis sequi nam commodi, possimus labore corrupti perferendis. Libero ad sapiente quod provident similique aspernatur at quidem pariatur quisquam eos sed qui, expedita eligendi consectetur nisi facilis culpa quas nesciunt esse ratione aut incidunt repellat ea. Fugiat, nam! Facere nobis tenetur minus quaerat blanditiis sapiente excepturi eligendi, ducimus officiis placeat nam maxime necessitatibus suscipit! Labore odio suscipit enim obcaecati quod aperiam rerum blanditiis? Aperiam perferendis repellendus, libero hic cumque, ea quae reiciendis a repellat dolore nisi quod earum incidunt rerum inventore! Beatae consectetur provident quae officiis, sapiente laboriosam vel odit a repellat sit est maiores aspernatur et eaque modi, optio quod, tenetur placeat cumque natus? Numquam officia vero voluptatum dolore id dolorum. Fugiat, repellendus deleniti, in maiores debitis natus ea ducimus est, culpa veniam libero enim aperiam obcaecati quo illo blanditiis beatae earum ex quae corporis nihil quos. Impedit, in. Adipisci omnis necessitatibus, quam illo eaque, dolore itaque consectetur suscipit cum iusto libero officia unde assumenda sit, obcaecati veniam? Aperiam accusantium magni perferendis repellat temporibus explicabo unde ut consequatur, id sunt voluptas amet veniam dolorum nostrum, magnam aliquam doloremque accusamus necessitatibus repellendus optio nulla! Temporibus quibusdam quis deleniti provident possimus, ipsam officia cumque excepturi illum molestias minus architecto neque?</p>
+         </div>
+         <div class="box">
+            <h3>Text Box 3</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eos animi maiores nesciunt, voluptate provident commodi, voluptatum ipsa vel repudiandae aperiam consectetur illum quam alias autem dicta eligendi, aliquam explicabo enim.</p>
+         </div>
+    </section>
+</body>
+</html>
